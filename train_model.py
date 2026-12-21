@@ -19,6 +19,6 @@ predictions = model.predict(X_test)
 accuracy = accuracy_score(y_test,predictions)
 print("Model Accuracy:",accuracy)
 #Save model
-with open("iris_MODEL.PKL", "wb")as file:
+with open("iris_model.pkl", "wb")as file:
   pickle.dump(model, file)
 print("Model saved successfully!")
