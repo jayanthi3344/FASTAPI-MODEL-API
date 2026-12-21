@@ -1,7 +1,7 @@
 import pickle
 import numpy as np
 from fastapi import FastAPI
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field 
 
 app = FastAPI(title="Iris Prediction API")
 
